@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Environment and secrets
+.env
+.env.*
+credentials.json
+
+# Claude Code local settings
+.claude/settings.local.json
+CLAUDE.local.md
