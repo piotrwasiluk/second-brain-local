@@ -1,0 +1,1 @@
+vote on many issues as a democracy and then pay the government for implementing them - incentivize action

@@ -1,0 +1,1 @@
+https://thedeletedscenes.substack.com/p/backyard-coffee-and-jazz-in-kyoto

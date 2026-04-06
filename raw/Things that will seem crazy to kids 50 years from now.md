@@ -1,0 +1,6 @@
+- driving yourself
+- Not knowing if you have a cancer growing in you until you have symptoms (regular comprehensive health check ups)
+- Driving yourself
+- Diets (not knowing whats healthy)
+- Killing animals for food
+- Manual child birth (not sure)

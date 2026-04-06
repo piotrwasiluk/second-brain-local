@@ -1,0 +1,1 @@
+Or make pnl leaderboards public so you can see that everyone loses moneyic so you can see that everyone lose

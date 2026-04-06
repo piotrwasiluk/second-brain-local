@@ -1,0 +1,1 @@
+https://blog.alexewerlof.com/p/when-a-team-is-too-big

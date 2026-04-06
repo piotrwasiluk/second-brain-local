@@ -1,0 +1,1 @@
+First tell the story as the victim, then as if you are 100% responsible for the outcome
