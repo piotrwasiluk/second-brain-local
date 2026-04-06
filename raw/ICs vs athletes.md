@@ -1,0 +1,1 @@
+are professional workers getting better each decade just as the athlete's are?

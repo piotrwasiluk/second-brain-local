@@ -1,0 +1,3 @@
+- with veo3 visualizations of exercises
+- time in exercise countdown
+- music (shuffle?)

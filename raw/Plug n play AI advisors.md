@@ -1,0 +1,1 @@
+Choose checkboxes on what content you want your assisstant to have (podcasts, books, yt videos, courses, etc)

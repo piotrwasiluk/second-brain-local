@@ -1,0 +1,5 @@
+- stinking rose restaurant
+- Pier
+- large Candy shop
+- muirwoods (record the trees with no people)
+- Ralphs thai chicken and rice soup ingredients

@@ -1,0 +1,1 @@
+Scan Meta AD library for top performing ads of competitors and generate them with the customers' product

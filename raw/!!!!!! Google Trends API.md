@@ -1,0 +1,1 @@
+https://developers.google.com/search/blog/2025/07/trends-api

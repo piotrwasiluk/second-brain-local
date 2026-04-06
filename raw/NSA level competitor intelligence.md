@@ -1,0 +1,1 @@
+Crunchbase for competitive intelligence

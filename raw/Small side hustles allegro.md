@@ -1,0 +1,6 @@
+- Dollar bills
+- Whatever is trending in movies
+- Upload your photo and we will send you your XXX (eg mclovin ID, pilot licence, cerified dzik)
+- **mass customisation**
+- pets’ face on socks (jungle creations)
+- pet portraits
