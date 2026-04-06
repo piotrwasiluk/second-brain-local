@@ -1,0 +1,1 @@
+Our hope is that this partnership is the domino that bankrupts your competitors and grants you a monopoly so powerful that you are dragged in front of congress.

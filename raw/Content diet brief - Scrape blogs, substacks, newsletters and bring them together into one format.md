@@ -1,0 +1,1 @@
+i.e. shaan puri, billy oppenheimer, etc etc into ona database easy to read

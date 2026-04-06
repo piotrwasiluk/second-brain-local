@@ -1,0 +1,2 @@
+- shirtless photo (in a comically large red devil headgear?)
+- Get good lighting in the bathroom

@@ -1,0 +1,1 @@
+0.69% of US exports contain blood (https://dynomight.net/blood/)

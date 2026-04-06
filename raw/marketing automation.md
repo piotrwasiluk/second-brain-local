@@ -1,0 +1,12 @@
+- Znajomość narzędzi MA (Customer.io, Braze, Bloomreach, Klaviyo) + Salesmanago
+- baselinker
+- google analytics
+- Beatapp pro for reels
+- adbro
+- Instories
+- Hexa
+- https://higgsfield.ai/
+- Blueprint.mov
+- Wayde for influencer discovery
+- HubSpot, Marketo, Pardot, SALESmanago
+- Narzędziaanalitycznych i do wizualizacji danych - m.in. GA4, Looker Studio, Excel;

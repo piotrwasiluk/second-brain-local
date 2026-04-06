@@ -1,0 +1,1 @@
+https://newsletter.foundersysk.com/p/the-side-project-imperative
