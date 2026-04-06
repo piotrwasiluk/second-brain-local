@@ -1,0 +1,6 @@
+- quizmate
+- Live jazz bar
+- karaoke
+- Sauna
+- Morsowanie
+- Tepfactor

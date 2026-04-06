@@ -1,0 +1,3 @@
+- content generation
+- ad generation
+- etc
